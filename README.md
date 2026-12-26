@@ -24,9 +24,9 @@ AI를 코드 쓰는 도구로만 쓰지 않습니다.<br>무엇을 만들지 묻
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://shoeout.dance"><img src="images/card-shoeout.webp" alt="SHOEOUT. 춤을 찍으면 AI가 어긋난 곳을 짚어 주는 연습 앱"></a>
+<a href="https://parkcoool.github.io/projects/shoeout/"><img src="https://parkcoool.github.io/img/card-shoeout.webp" alt="SHOEOUT. 춤을 찍으면 AI가 어긋난 곳을 짚어 주는 연습 앱"></a>
 
-**[SHOEOUT](https://shoeout.dance)** · 3인 팀, 모바일 앱 담당
+**[SHOEOUT](https://parkcoool.github.io/projects/shoeout/)** · 3인 팀, 모바일 앱 담당
 
 검색 기록에서 막히는 이유를 찾아, 결과가 없는 검색을 약 66%에서 37%로 줄였습니다.
 
@@ -36,9 +36,9 @@ AI를 코드 쓰는 도구로만 쓰지 않습니다.<br>무엇을 만들지 묻
 </td>
 <td width="50%" valign="top">
 
-<a href="https://play.google.com/store/apps/details?id=com.parkcool.lymoapp"><img src="images/card-lymo.webp" alt="Lymo. 지금 듣는 노래의 가사를 풀이해 주는 Android 앱"></a>
+<a href="https://parkcoool.github.io/projects/lymo/"><img src="https://parkcoool.github.io/img/card-lymo.webp" alt="Lymo. 지금 듣는 노래의 가사를 풀이해 주는 Android 앱"></a>
 
-**[Lymo](https://play.google.com/store/apps/details?id=com.parkcool.lymoapp)** · 1인 개발
+**[Lymo](https://parkcoool.github.io/projects/lymo/)** · 1인 개발
 
 60초 모의 재생에서 화면 컴포넌트 실행을 601회에서 29회로 줄였습니다.
 
@@ -49,9 +49,9 @@ AI를 코드 쓰는 도구로만 쓰지 않습니다.<br>무엇을 만들지 묻
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/parkcoool/AI-HUB-FE-V2"><img src="images/card-ai-hub.webp" alt="AI HUB. 여러 AI 모델을 쓴 만큼만 결제하는 웹 서비스"></a>
+<a href="https://parkcoool.github.io/projects/ai-hub/"><img src="https://parkcoool.github.io/img/card-ai-hub.webp" alt="AI HUB. 여러 AI 모델을 쓴 만큼만 결제하는 웹 서비스"></a>
 
-**[AI HUB](https://github.com/parkcoool/AI-HUB-FE-V2)** · 프론트엔드 1인
+**[AI HUB](https://parkcoool.github.io/projects/ai-hub/)** · 프론트엔드 1인
 
 채팅 스트리밍과 대시보드를 만들고, LCP를 약 2.2초에서 1.6초로 줄였습니다.
 
@@ -60,11 +60,11 @@ AI를 코드 쓰는 도구로만 쓰지 않습니다.<br>무엇을 만들지 묻
 </td>
 <td width="50%" valign="top">
 
-<a href="https://parkcoool.notion.site/0510b36f18b449649f5995fe69d5c8bb"><img src="images/card-zipkok.webp" alt="집콕. 자취방을 찾고 비교하는 웹앱"></a>
+<a href="https://parkcoool.github.io/projects/zipkok/"><img src="https://parkcoool.github.io/img/card-zipkok.webp" alt="집콕. 자취방을 찾고 비교하는 웹앱"></a>
 
-**[집콕](https://parkcoool.notion.site/0510b36f18b449649f5995fe69d5c8bb)** · 프론트엔드 3인 중 1인
+**[집콕](https://parkcoool.github.io/projects/zipkok/)** · 프론트엔드 3인 중 1인
 
-낮은 가격을 더 세밀하게 고르는 슬라이더를 만들었습니다.
+낮은 가격을 더 세밀하게 고르는 슬라이더를 만들었습니다. 페이지에서 직접 움직여 볼 수 있습니다.
 
 <a href="https://github.com/Zip-kok/Zipkok-FrontEnd"><img src="https://img.shields.io/badge/코드-181717?style=flat-square&logo=github&logoColor=white" alt="코드"></a>
 
