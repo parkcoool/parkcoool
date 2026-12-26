@@ -49,9 +49,9 @@ AI를 코드 쓰는 도구로만 쓰지 않습니다.<br>무엇을 만들지 묻
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://ai-hub-fe-v2-sandy.vercel.app"><img src="images/card-ai-hub.webp" alt="AI HUB. 여러 AI 모델을 쓴 만큼만 결제하는 웹 서비스"></a>
+<a href="https://github.com/parkcoool/AI-HUB-FE-V2"><img src="images/card-ai-hub.webp" alt="AI HUB. 여러 AI 모델을 쓴 만큼만 결제하는 웹 서비스"></a>
 
-**[AI HUB](https://ai-hub-fe-v2-sandy.vercel.app)** · 프론트엔드 1인
+**[AI HUB](https://github.com/parkcoool/AI-HUB-FE-V2)** · 프론트엔드 1인
 
 채팅 스트리밍과 대시보드를 만들고, LCP를 약 2.2초에서 1.6초로 줄였습니다.
 
