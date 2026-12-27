@@ -28,7 +28,7 @@ AI를 코드 쓰는 도구로만 쓰지 않습니다.<br>무엇을 만들지 묻
 
 **[SHOEOUT](https://parkcoool.github.io/projects/shoeout/)** · 3인 팀, 모바일 앱 담당
 
-검색 기록에서 막히는 이유를 찾아, 결과가 없는 검색을 약 66%에서 37%로 줄였습니다.
+검색 기록에서 막히는 이유를 찾아, 결과가 없는 검색을 약 67.9%에서 36.4%로 줄였습니다.
 
 <a href="https://apps.apple.com/kr/app/id6798658391"><img src="https://img.shields.io/badge/App_Store-0D96F6?style=flat-square&logo=appstore&logoColor=white" alt="App Store"></a>
 <a href="https://play.google.com/store/apps/details?id=com.ozyoda.shoeout"><img src="https://img.shields.io/badge/Google_Play-01875F?style=flat-square&logo=googleplay&logoColor=white" alt="Google Play"></a>
@@ -40,7 +40,7 @@ AI를 코드 쓰는 도구로만 쓰지 않습니다.<br>무엇을 만들지 묻
 
 **[Lymo](https://parkcoool.github.io/projects/lymo/)** · 1인 개발
 
-60초 모의 재생에서 화면 컴포넌트 실행을 601회에서 29회로 줄였습니다.
+60초 모의 재생에서 화면 컴포넌트 실행을 559회에서 32회로 줄였습니다.
 
 <a href="https://play.google.com/store/apps/details?id=com.parkcool.lymoapp"><img src="https://img.shields.io/badge/Google_Play-01875F?style=flat-square&logo=googleplay&logoColor=white" alt="Google Play"></a>
 
@@ -53,7 +53,7 @@ AI를 코드 쓰는 도구로만 쓰지 않습니다.<br>무엇을 만들지 묻
 
 **[AI HUB](https://parkcoool.github.io/projects/ai-hub/)** · 프론트엔드 1인
 
-채팅 스트리밍과 대시보드를 만들고, LCP를 약 2.2초에서 1.6초로 줄였습니다.
+채팅 스트리밍과 대시보드를 만들고, LCP를 약 4.9초에서 1.6초로 줄였습니다.
 
 <a href="https://github.com/parkcoool/AI-HUB-FE-V2"><img src="https://img.shields.io/badge/코드-181717?style=flat-square&logo=github&logoColor=white" alt="코드"></a>
 
