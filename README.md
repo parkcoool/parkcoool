@@ -72,8 +72,6 @@ AI를 코드 쓰는 도구로만 쓰지 않습니다.<br>무엇을 만들지 묻
 </tr>
 </table>
 
-🎮 브라우저에서 바로 해 보기: [SHOEOUT ARCADE](https://shoeout-game.pages.dev) (OpenAI Game Builders Seoul 2026 본선 진출작, 게임 1종 개발)
-
 ## 🛠️ 주로 쓰는 기술
 
 <div align="center">
