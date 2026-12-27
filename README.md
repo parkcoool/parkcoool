@@ -1,12 +1,12 @@
 <div align="center">
 
-<a href="https://parkcoool.github.io/"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0c1d2e,100:1d5fe0&height=210&section=header&text=Siwon%20Park&fontColor=ffffff&fontSize=60&fontAlignY=36&desc=Product-minded%20Developer&descSize=20&descAlignY=57" alt="Siwon Park, Product-minded Developer"></a>
+<a href="https://parkcoool.github.io/?utm_source=github&utm_medium=referral&utm_campaign=profile&utm_content=header"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0c1d2e,100:1d5fe0&height=210&section=header&text=Siwon%20Park&fontColor=ffffff&fontSize=60&fontAlignY=36&desc=Product-minded%20Developer&descSize=20&descAlignY=57" alt="Siwon Park, Product-minded Developer"></a>
 
 ### 사용자 문제를 발견하고, 기술로 해결하고, 데이터로 검증합니다
 
 AI를 코드 쓰는 도구로만 쓰지 않습니다.<br>무엇을 만들지 묻는 일부터 결과를 비교하는 일까지, 개발하는 과정 자체를 다시 설계합니다.
 
-<a href="https://parkcoool.github.io/"><img src="https://img.shields.io/badge/포트폴리오-1D5FE0?style=for-the-badge&logo=react&logoColor=white" alt="포트폴리오"></a>
+<a href="https://parkcoool.github.io/?utm_source=github&utm_medium=referral&utm_campaign=profile&utm_content=portfolio_badge"><img src="https://img.shields.io/badge/포트폴리오-1D5FE0?style=for-the-badge&logo=react&logoColor=white" alt="포트폴리오"></a>
 <a href="https://parkcool.tistory.com/"><img src="https://img.shields.io/badge/기술_블로그-FF5A4A?style=for-the-badge&logo=tistory&logoColor=white" alt="기술 블로그"></a>
 
 </div>
@@ -24,9 +24,9 @@ AI를 코드 쓰는 도구로만 쓰지 않습니다.<br>무엇을 만들지 묻
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://parkcoool.github.io/projects/shoeout/"><img src="https://parkcoool.github.io/img/card-shoeout.webp" alt="SHOEOUT. 춤을 찍으면 AI가 어긋난 곳을 짚어 주는 연습 앱"></a>
+<a href="https://parkcoool.github.io/projects/shoeout/?utm_source=github&utm_medium=referral&utm_campaign=profile&utm_content=shoeout_card"><img src="https://parkcoool.github.io/img/card-shoeout.webp" alt="SHOEOUT. 춤을 찍으면 AI가 어긋난 곳을 짚어 주는 연습 앱"></a>
 
-**[SHOEOUT](https://parkcoool.github.io/projects/shoeout/)** · 3인 팀, 모바일 앱 담당
+**[SHOEOUT](https://parkcoool.github.io/projects/shoeout/?utm_source=github&utm_medium=referral&utm_campaign=profile&utm_content=shoeout_title)** · 3인 팀, 모바일 앱 담당
 
 검색 기록에서 막히는 이유를 찾아, 결과가 없는 검색을 약 67.9%에서 36.4%로 줄였습니다.
 
@@ -36,9 +36,9 @@ AI를 코드 쓰는 도구로만 쓰지 않습니다.<br>무엇을 만들지 묻
 </td>
 <td width="50%" valign="top">
 
-<a href="https://parkcoool.github.io/projects/lymo/"><img src="https://parkcoool.github.io/img/card-lymo.webp" alt="Lymo. 지금 듣는 노래의 가사를 풀이해 주는 Android 앱"></a>
+<a href="https://parkcoool.github.io/projects/lymo/?utm_source=github&utm_medium=referral&utm_campaign=profile&utm_content=lymo_card"><img src="https://parkcoool.github.io/img/card-lymo.webp" alt="Lymo. 지금 듣는 노래의 가사를 풀이해 주는 Android 앱"></a>
 
-**[Lymo](https://parkcoool.github.io/projects/lymo/)** · 1인 개발
+**[Lymo](https://parkcoool.github.io/projects/lymo/?utm_source=github&utm_medium=referral&utm_campaign=profile&utm_content=lymo_title)** · 1인 개발
 
 60초 모의 재생에서 화면 컴포넌트 실행을 559회에서 32회로 줄였습니다.
 
@@ -49,9 +49,9 @@ AI를 코드 쓰는 도구로만 쓰지 않습니다.<br>무엇을 만들지 묻
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://parkcoool.github.io/projects/ai-hub/"><img src="https://parkcoool.github.io/img/card-ai-hub.webp" alt="AI HUB. 여러 AI 모델을 쓴 만큼만 결제하는 웹 서비스"></a>
+<a href="https://parkcoool.github.io/projects/ai-hub/?utm_source=github&utm_medium=referral&utm_campaign=profile&utm_content=ai-hub_card"><img src="https://parkcoool.github.io/img/card-ai-hub.webp" alt="AI HUB. 여러 AI 모델을 쓴 만큼만 결제하는 웹 서비스"></a>
 
-**[AI HUB](https://parkcoool.github.io/projects/ai-hub/)** · 프론트엔드 1인
+**[AI HUB](https://parkcoool.github.io/projects/ai-hub/?utm_source=github&utm_medium=referral&utm_campaign=profile&utm_content=ai-hub_title)** · 프론트엔드 1인
 
 채팅 스트리밍과 대시보드를 만들고, LCP를 약 4.9초에서 1.6초로 줄였습니다.
 
@@ -60,9 +60,9 @@ AI를 코드 쓰는 도구로만 쓰지 않습니다.<br>무엇을 만들지 묻
 </td>
 <td width="50%" valign="top">
 
-<a href="https://parkcoool.github.io/projects/zipkok/"><img src="https://parkcoool.github.io/img/card-zipkok.webp" alt="집콕. 자취방을 찾고 비교하는 웹앱"></a>
+<a href="https://parkcoool.github.io/projects/zipkok/?utm_source=github&utm_medium=referral&utm_campaign=profile&utm_content=zipkok_card"><img src="https://parkcoool.github.io/img/card-zipkok.webp" alt="집콕. 자취방을 찾고 비교하는 웹앱"></a>
 
-**[집콕](https://parkcoool.github.io/projects/zipkok/)** · 프론트엔드 3인 중 1인
+**[집콕](https://parkcoool.github.io/projects/zipkok/?utm_source=github&utm_medium=referral&utm_campaign=profile&utm_content=zipkok_title)** · 프론트엔드 3인 중 1인
 
 낮은 가격을 더 세밀하게 고르는 슬라이더를 만들었습니다. 페이지에서 직접 움직여 볼 수 있습니다.
 
