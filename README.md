@@ -24,7 +24,7 @@ AI를 코드 쓰는 도구로만 쓰지 않습니다.<br>무엇을 만들지 묻
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://parkcoool.github.io/projects/shoeout/?utm_source=github&utm_medium=referral&utm_campaign=profile&utm_content=shoeout_card"><img src="https://parkcoool.github.io/img/card-shoeout.webp" alt="SHOEOUT. 춤을 찍으면 AI가 어긋난 곳을 짚어 주는 연습 앱"></a>
+<a href="https://parkcoool.github.io/projects/shoeout/?utm_source=github&utm_medium=referral&utm_campaign=profile&utm_content=shoeout_card"><img src="./images/card-shoeout.webp" alt="SHOEOUT. 춤을 찍으면 AI가 어긋난 곳을 짚어 주는 연습 앱"></a>
 
 **[SHOEOUT](https://parkcoool.github.io/projects/shoeout/?utm_source=github&utm_medium=referral&utm_campaign=profile&utm_content=shoeout_title)** · 3인 팀, 모바일 앱 담당
 
@@ -36,7 +36,7 @@ AI를 코드 쓰는 도구로만 쓰지 않습니다.<br>무엇을 만들지 묻
 </td>
 <td width="50%" valign="top">
 
-<a href="https://parkcoool.github.io/projects/lymo/?utm_source=github&utm_medium=referral&utm_campaign=profile&utm_content=lymo_card"><img src="https://parkcoool.github.io/img/card-lymo.webp" alt="Lymo. 지금 듣는 노래의 가사를 풀이해 주는 Android 앱"></a>
+<a href="https://parkcoool.github.io/projects/lymo/?utm_source=github&utm_medium=referral&utm_campaign=profile&utm_content=lymo_card"><img src="./images/card-lymo.webp" alt="Lymo. 지금 듣는 노래의 가사를 풀이해 주는 Android 앱"></a>
 
 **[Lymo](https://parkcoool.github.io/projects/lymo/?utm_source=github&utm_medium=referral&utm_campaign=profile&utm_content=lymo_title)** · 1인 개발
 
